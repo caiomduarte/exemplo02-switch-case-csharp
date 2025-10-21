@@ -1,0 +1,6 @@
+D:\home\caio_32493\Documents\Exemplo Cores\bin\Debug\Exemplo Cores.exe.config
+D:\home\caio_32493\Documents\Exemplo Cores\bin\Debug\Exemplo Cores.exe
+D:\home\caio_32493\Documents\Exemplo Cores\obj\Debug\Exemplo Cores.csproj.AssemblyReference.cache
+D:\home\caio_32493\Documents\Exemplo Cores\obj\Debug\Exemplo Cores.csproj.CoreCompileInputs.cache
+D:\home\caio_32493\Documents\Exemplo Cores\obj\Debug\Exemplo Cores.exe
+D:\home\caio_32493\Documents\Exemplo Cores\obj\Debug\Exemplo Cores.pdb
